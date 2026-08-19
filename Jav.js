@@ -14,7 +14,7 @@ const yesbtn = document.getElementById("yes")
     function move() {
     const btn = document.getElementById('no');
     heading2.innerHTML = " !!! Wala lilibre mo ako !!! "
-    const container = btn.parentElement; // Assumes the button is inside a relatively positioned container
+    const container = btn.parentElement;
     const maxX = container.clientWidth - btn.clientWidth;
     const maxY = container.clientHeight - btn.clientHeight;
 
